@@ -1,0 +1,5 @@
+int x;
+int y;
+x = 10;
+y = 20 - 30;
+print(20+y);
